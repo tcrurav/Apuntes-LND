@@ -230,9 +230,9 @@ El resultado en tu navegador es el siguiente:
 
 Es importante que comprendas los siguientes selectores:
 
-- Selector universal, que selecciona todos los elementos de la página.
-- Selector de agrupación, que selecciona todos los elementos que aparecen en el selector separados por comas.
-- Selector de tipo, que selecciona todos los elementos de un tipo. En el ejemplo todos los elementos `<p>` de la página.
+- `Selector universal`, que selecciona todos los elementos de la página.
+- `Selector de agrupación`, que selecciona todos los elementos que aparecen en el selector separados por comas.
+- `Selector de tipo`, que selecciona todos los elementos de un tipo. En el ejemplo todos los elementos `<p>` de la página.
 
 **IMPORTANTE:** Si a un elemento le afectan varias reglas para una misma propiedad, la cascada determina cuál tiene prioridad. Si tienen igual importancia, origen y especificidad, prevalece la última declaración aplicable. En cualquier caso veremos más adelante con detenimiento este aspecto.
 
@@ -303,7 +303,7 @@ El resultado en el navegador es el siguiente:
 
 Ten en cuenta lo siguiente:
 
-- El selector de clase “.” aplica el mismo estilo a todos los elementos de dicha clase. Fíjate que en este caso los selectores .first-group y .second-group
+- `El selector de clase “.”` aplica el mismo estilo a todos los elementos de dicha clase. Fíjate que en este caso los selectores .first-group y .second-group
 - El atributo `font-weight`, aplica el peso a aplicar. En este ejemplo: bold, que es negrita.
 - El atributo `font-style`, aplica el estilo “italic” o cursiva en este ejemplo.
 
@@ -361,7 +361,7 @@ El resultado en el navegador es el siguiente:
 
 Ten en cuenta lo siguiente:
 
-- El selector id “#” aplica el estilo a un único elemento en el documento HTML.
+- `El selector id “#”` aplica el estilo a un único elemento en el documento HTML.
 
 **IMPORTANTE:** No puede haber dos elementos HTML con el mismo valor en el atributo id en un mismo documento HTML.
 
@@ -597,7 +597,7 @@ Observa lo siguiente:
     - `outline-color`, indica el color que en este caso es marrón (brown).
     - `outline-style`, que en este caso es a trazos (dashed).
     - `outline-width`, que es el ancho del outline.
-    - outline-offset, es lo que se separa del borde y por eso se superpone al elemento `<h1>`, porque además el outline no pertenece realmente al elemento. Podría ser incluso negativo en cuyo caso estaría dentro del elemento.
+    - `outline-offset`, es lo que se separa del borde y por eso se superpone al elemento `<h1>`, porque además el outline no pertenece realmente al elemento. Podría ser incluso negativo en cuyo caso estaría dentro del elemento.
 - El outline se diferencia de los bordes en que:
     - Está fuera de las dimensiones del elemento. Ten en cuenta que si usamos `box-sizing`: `border-box` el border y el padding son parte del width y height del elemento.
     - Puede superponerse a otros elementos como en este caso se ha superpuesto al elemento `<h1>`.
@@ -674,9 +674,9 @@ El resultado en el navegador es el siguiente:
 
 Prueba de forma interactiva los colores HSL, RGB y HEX aquí:
 
-- HSL: <https://www.w3schools.com/css/css_colors_hsl.asp>
-- RGB: <https://www.w3schools.com/css/css_colors_rgb.asp>
-- HEX: <https://www.w3schools.com/css/css_colors_hex.asp>
+- `HSL`: <https://www.w3schools.com/css/css_colors_hsl.asp>
+- `RGB`: <https://www.w3schools.com/css/css_colors_rgb.asp>
+- `HEX`: <https://www.w3schools.com/css/css_colors_hex.asp>
 
 ## 6. CSS en línea, interno y externo.
 
@@ -775,15 +775,15 @@ El resultado en el navegador es el siguiente:
 
 Los estilos pueden ser:
 
-- En línea, van dentro del atributo style de un elemento. Se usan, por ejemplo, en el elemento `<tr>` dentro del elemento `<tfoot>`.
-- Internos, van dentro del elemento `<style>` dentro del elemento `<head>`. Fíjate en el ejemplo.
-- Externos, van en un fichero externo, con extensión .css. Se asocian con el elemento `<link>` en el fichero HTML. Fíjate en el ejemplo.
+- `En línea`, van dentro del atributo style de un elemento. Se usan, por ejemplo, en el elemento `<tr>` dentro del elemento `<tfoot>`.
+- `Internos`, van dentro del elemento `<style>` dentro del elemento `<head>`. Fíjate en el ejemplo.
+- `Externos`, van en un fichero externo, con extensión .css. Se asocian con el elemento `<link>` en el fichero HTML. Fíjate en el ejemplo.
 
 **IMPORTANTE:** Se deberían usar estilos externos siempre que sea posible. Los estilos en línea sólo se deberían usar de forma muy puntual.
 
 En este ejemplo hay además muchos aspectos interesantes:
 
-- Hay una pseudoclase: El selector se aplica a todos los elementos `<tr>` que ocupen una posición par (even en inglés).
+- Hay una `pseudoclase`: El selector se aplica a todos los elementos `<tr>` que ocupen una posición par (even en inglés).
 
 ```html
 <style>
@@ -872,7 +872,7 @@ Aquí hay muchas cosas interesantes que analizar:
 
 Ya lo hemos visto anteriormente pero fíjate:
 
-- Estamos usando el selector universal “*” para normalizar, es decir para eliminar los valores por defecto que cada navegador tiene por defecto.
+- Estamos usando el `selector universal “*”` para normalizar, es decir para eliminar los valores por defecto que cada navegador tiene por defecto.
 
 > **Observa y prueba**
 > Quita el selector universal del fichero CSS en este ejemplo usando el navegador Firefox. ¿Ves los estilos que usa por defecto el Mozilla Firefox?
@@ -945,9 +945,9 @@ El resultado en el navegador es el siguiente:
 
 Hay muchas maneras de añadir iconos a tu sitio web. Algunos ejemplos interesantes para ello son:
 
-- Font Awesome: <https://fontawesome.com/search>
-- Bootstrap: <https://icons.getbootstrap.com/>
-- Google icons: <https://fonts.google.com/icons>
+- `Font Awesome`: <https://fontawesome.com/search>
+- `Bootstrap`: <https://icons.getbootstrap.com/>
+- `Google icons`: <https://fonts.google.com/icons>
 
 En este ejercicio estás usando los iconos de Google.
 
@@ -1135,9 +1135,9 @@ El resultado en el navegador es el siguiente:
 
 Ten en cuenta que:
 
-- Los elementos en línea (inline), no empiezan en una nueva línea y cogen sólo el ancho que necesitan. No se les puede aplicar los atributos CSS width y height, ni tampoco `margin-top` y `margin-bottom`.
-- Los elementos en bloque (block), siempre comienzan en una nueva línea y cogen todo el ancho disponible estirándose para ocupar toda la línea. Sí se les puede aplicar width y height, así como `margin-top` y `margin-bottom`, pero en cualquier caso ocupan toda la línea. Aunque más adelante veremos que este comportamiento se puede modificar con flex.
-- Los elementos `inline-block`, son elementos que se comportan como elementos en línea pero a los que se les puede cambiar el tamaño con width y height, así como aplicarles `margin-top` y `margin-bottom`.
+- Los `elementos en línea (inline)`, no empiezan en una nueva línea y cogen sólo el ancho que necesitan. No se les puede aplicar los atributos CSS width y height, ni tampoco `margin-top` y `margin-bottom`.
+- Los `elementos en bloque (block)`, siempre comienzan en una nueva línea y cogen todo el ancho disponible estirándose para ocupar toda la línea. Sí se les puede aplicar width y height, así como `margin-top` y `margin-bottom`, pero en cualquier caso ocupan toda la línea. Aunque más adelante veremos que este comportamiento se puede modificar con flex.
+- Los `elementos inline-block`, son elementos que se comportan como elementos en línea pero a los que se les puede cambiar el tamaño con width y height, así como aplicarles `margin-top` y `margin-bottom`.
 
 ## 10. `display: none` vs `visibility:hidden`
 
@@ -1233,11 +1233,11 @@ Ten en cuenta que:
 
 En CSS veremos cinco familias de fuentes genéricas clásicas:
 
-- Fuentes Serif (con remates) - Tienen pequeños trazos en los extremos de cada letra. Transmiten una sensación de formalidad y elegancia.
-- Fuentes Sans-serif (sin remates) - Tienen líneas limpias, sin pequeños trazos adicionales. Ofrecen una apariencia moderna y minimalista.
-- Fuentes Monospace (monoespaciadas) - Todas las letras tienen el mismo ancho fijo. Crean una apariencia mecánica.
-- Fuentes Cursive (cursivas) - Imitan la escritura a mano de las personas.
-- Fuentes Fantasy (fantasía) - Son fuentes decorativas y creativas, con diseños originales y divertidos.
+- `Fuentes Serif (con remates)` - Tienen pequeños trazos en los extremos de cada letra. Transmiten una sensación de formalidad y elegancia.
+- `Fuentes Sans-serif (sin remates)` - Tienen líneas limpias, sin pequeños trazos adicionales. Ofrecen una apariencia moderna y minimalista.
+- `Fuentes Monospace (monoespaciadas)` - Todas las letras tienen el mismo ancho fijo. Crean una apariencia mecánica.
+- `Fuentes Cursive (cursivas)` - Imitan la escritura a mano de las personas.
+- `Fuentes Fantasy (fantasía)` - Son fuentes decorativas y creativas, con diseños originales y divertidos.
 
 ### 11.2. Serif vs sans-serif
 
@@ -1339,11 +1339,11 @@ Como no hay fuentes Web Safe 100%, es por lo que hay que utilizar fuentes de “
 
 | Familia | Ejemplos de fuentes |
 | --- | --- |
-| Serif | Times New Roman, Georgia, Garamond |
-| Sans-serif | Arial, Helvetica, Verdana |
-| Monospace | Courier New, Consolas, Monaco |
-| Cursive | Brush Script MT, Comic Sans MS, Lucida Handwriting |
-| Fantasy | Impact, Papyrus, Copperplate |
+| `Serif` | Times New Roman, Georgia, Garamond |
+| `Sans-serif` | Arial, Helvetica, Verdana |
+| `Monospace` | Courier New, Consolas, Monaco |
+| `Cursive` | Brush Script MT, Comic Sans MS, Lucida Handwriting |
+| `Fantasy` | Impact, Papyrus, Copperplate |
 
 ### 11.5. Fuentes de Google
 
@@ -1561,11 +1561,11 @@ Varias propiedades CSS aceptan valores de «longitud», como `font-size`, width,
 
 CSS tiene dos tipos de unidades:
 
-- Unidades absolutas de CSS
+- `Unidades absolutas` de CSS
     - Las unidades absolutas son fijas, y la longitud expresada en cualquiera de ellas tendrá exactamente el tamaño especificado.
     - Las unidades absolutas no se ajustan automáticamente al tamaño de la pantalla. Para el diseño web adaptable conviene combinarlas con unidades relativas. Son especialmente útiles para medidas precisas y para estilos de impresión.
     - La unidad absoluta más utilizada es px (píxeles).
-- Unidades relativas de CSS:
+- `Unidades relativas` de CSS:
     - Las unidades relativas especifican una longitud en relación con otra propiedad de longitud (como el elemento padre, el elemento raíz o el área visible de la página en el navegador, también llamada viewport).
     - Las unidades de longitud relativas se adaptan mejor a los diferentes tamaños de pantalla, lo que las hace ideales para el diseño web adaptable (responsive design).
     - Las dos unidades relativas más utilizadas son em y rem.
@@ -1574,12 +1574,12 @@ CSS tiene dos tipos de unidades:
 
 | Unidad | Nombre | Descripción |
 | --- | --- | --- |
-| `px` | Píxeles | La unidad absoluta más utilizada para pantallas (1px = 1/96 de pulgada). |
-| `cm` | Centímetros | Se utiliza principalmente en hojas de estilo para impresión. |
-| `mm` | Milímetros | Se utiliza principalmente en hojas de estilo para impresión. |
-| `in` | Pulgadas | Se utiliza principalmente en impresión (1in = 96px = 2,54cm). |
-| `pt` | Puntos | Unidad tipográfica (1pt = 1/72 de pulgada). |
-| `pc` | Picas | Unidad utilizada en impresión (1pc = 12pt). |
+| `px` | `Píxeles` | La unidad absoluta más utilizada para pantallas (1px = 1/96 de pulgada). |
+| `cm` | `Centímetros` | Se utiliza principalmente en hojas de estilo para impresión. |
+| `mm` | `Milímetros` | Se utiliza principalmente en hojas de estilo para impresión. |
+| `in` | `Pulgadas` | Se utiliza principalmente en impresión (1in = 96px = 2,54cm). |
+| `pt` | `Puntos` | Unidad tipográfica (1pt = 1/72 de pulgada). |
+| `pc` | `Picas` | Unidad utilizada en impresión (1pc = 12pt). |
 
 ### 14.2. Unidades relativas más usadas
 
@@ -1726,7 +1726,7 @@ Otros aspectos a destacar en este ejemplo:
 - `border-radius`: consigue una esquina redondeada. ¿lo ves en el ejemplo?
 - `min-width`: el elemento puede ser más ancho, pero no más estrecho.
 - `max-width`: el elemento nunca puede ser más ancho, pero sí más estrecho.
-- flex, gap y `flex-wrap`: Lo vemos en próximos apartados con detalle. De momento piensa, fijándote en el dibujo, en una forma de colocar los elementos en una dimensión dónde hay un contenedor de color lila, `<div class="container">`, unas cajas de color naranja,  `<div class="box">`, y el espacio entre las cajas es el gap (espacio en español).
+- `flex`, `gap` y `flex-wrap`: Lo vemos en próximos apartados con detalle. De momento piensa, fijándote en el dibujo, en una forma de colocar los elementos en una dimensión dónde hay un contenedor de color lila, `<div class="container">`, unas cajas de color naranja,  `<div class="box">`, y el espacio entre las cajas es el gap (espacio en español).
 
 ![Contenedor flex con cajas](imagenes/pagina-42-02.png)
 
@@ -2049,7 +2049,7 @@ Ten en cuenta lo siguiente:
 
 - En el contenedor hemos colocado los siguientes estilos:
     - `display: flex`, que indica que estamos usando flex.
-    - gap, que es el espacio que hay entre cajas. Sólo entre las cajas y no entre las cajas y el contenedor.
+    - `gap`, que es el espacio que hay entre cajas. Sólo entre las cajas y no entre las cajas y el contenedor.
     - `flex-direction`, que indica si las cajas se distribuyen horizontalmente (row) o verticalmente (column)
 
 ### 16.2. Ejemplo para distribuir las cajas en el eje principal.
