@@ -2,10 +2,6 @@
 
 *Una guía muy práctica: aprende haciendo*
 
-**LND (Lenguajes de Marcas y Sistemas de Gestión de Información)** · 1.º DAM
-
-*Material original: Tiburcio Cruz.*
-
 ## Contenido
 
 - [0. Antes de empezar](#0-antes-de-empezar)
