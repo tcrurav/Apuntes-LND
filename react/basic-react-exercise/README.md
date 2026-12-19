@@ -1,3 +1,8 @@
+<p align="right">
+  <a href="./README.md" title="Español"><img src="../../flags/es.svg" width="40" height="24" alt="Español"></a>
+  <a href="./README.en.md" title="English"><img src="../../flags/gb.svg" width="40" height="24" alt="English"></a>
+</p>
+
 # React básico — ejemplos de LND
 
 1. Instala una versión LTS de Node.js (22.12 o posterior, o la exigida por Vite).

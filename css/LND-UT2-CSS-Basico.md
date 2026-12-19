@@ -1,3 +1,8 @@
+<p align="right">
+  <a href="./LND-UT2-CSS-Basico.md" title="Español"><img src="../flags/es.svg" width="40" height="24" alt="Español"></a>
+  <a href="./LND-UT2-CSS-Basico.en.md" title="English"><img src="../flags/gb.svg" width="40" height="24" alt="English"></a>
+</p>
+
 # U.T. 2 — CSS básico
 
 *Una guía muy práctica: aprende haciendo*
