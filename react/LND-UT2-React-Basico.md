@@ -2,10 +2,6 @@
 
 *Una guía muy práctica: aprende haciendo*
 
-**LND (Lenguajes de Marcas y Sistemas de Gestión de Información)** · 1.º DAM
-
-*Continuación de los apuntes de JavaScript básico.*
-
 ## Contenido
 
 - [0. Antes de empezar](#0-antes-de-empezar)
@@ -58,9 +54,9 @@ Al terminar sabrás:
 
 Necesitarás tener instalado:
 
-- Node.js en una versión LTS compatible con Vite (preferiblemente 22.12 o posterior, o la versión que indique Vite).
-- Visual Studio Code.
-- Un navegador moderno, por ejemplo Chrome o Firefox.
+- `Node.js` en una versión LTS compatible con Vite (preferiblemente 22.12 o posterior, o la versión que indique Vite).
+- `Visual Studio Code`.
+- Un navegador moderno, por ejemplo `Chrome` o `Firefox`.
 
 Abre una terminal y comprueba que tienes Node.js y npm:
 
@@ -83,8 +79,6 @@ npm run dev
 Si aparece alguna pregunta durante la instalación, sigue las indicaciones. Abre en el navegador la URL que aparece en la terminal (habitualmente `http://localhost:5173`). Mantén la terminal abierta mientras haces los ejercicios.
 
 > **MUY IMPORTANTE:** En Visual Studio Code abre la carpeta completa `basic-react-exercise`, no los ficheros aisladamente. No abras `index.html` con doble clic ni uses Live Server en lugar de Vite: los archivos JSX necesitan el entorno de desarrollo.
-
-Si tienes el ZIP que acompaña a estos apuntes, puedes saltarte el comando `npm create vite`: descomprime el ZIP, abre la carpeta `basic-react-exercise`, ejecuta `npm install` y después `npm run dev`. El proyecto ya contiene todos los ejercicios.
 
 ### 0.2. Guía de estilos
 
@@ -123,13 +117,13 @@ JSX permite escribir etiquetas parecidas a HTML dentro de JavaScript. No es HTML
 Por ejemplo:
 
 ```jsx
-const workshopName = "Bicis Rápidas";
-const availableBikes = 7;
+const WORKSHOP_NAME = "Bicis Rápidas";
+const AVAILABLE_BIKES = 7;
 
 const element = (
     <section>
-        <h2>{workshopName}</h2>
-        <p>Bicicletas preparadas: {availableBikes}</p>
+        <h2>{WORKSHOP_NAME}</h2>
+        <p>Bicicletas preparadas: {AVAILABLE_BIKES}</p>
     </section>
 );
 ```
@@ -222,13 +216,13 @@ function WorkshopHeader({ name }) {
 
 export default function Exercise01() {
     const WORKSHOP_NAME = "Bicis Rápidas";
-    const availableBikes = 5 + 2;
+    const AVAILABLE_BIKES = 5 + 2;
 
     return (
         <main>
             <h1>Ejercicio 1</h1>
             <WorkshopHeader name={WORKSHOP_NAME} />
-            <p>Bicicletas preparadas: {availableBikes}</p>
+            <p>Bicicletas preparadas: {AVAILABLE_BIKES}</p>
         </main>
     );
 }
@@ -354,7 +348,7 @@ El resultado en el navegador es:
 En este ejemplo ten en cuenta que:
 
 - `Exercise01` y `WorkshopHeader` son componentes.
-- `WORKSHOP_NAME` es un valor constante y `availableBikes` es resultado de una expresión de JavaScript.
+- `WORKSHOP_NAME` es un valor constante y `AVAILABLE_BIKES` es resultado de una expresión de JavaScript.
 - Al escribir `<WorkshopHeader name={WORKSHOP_NAME} />` estamos pasando la propiedad `name` al componente.
 - `function WorkshopHeader({ name })` recibe esa propiedad por desestructuración. Las *props* son los datos que recibe un componente de su padre y no deben modificarse dentro del componente.
 - Con `export default` exportamos el componente para que otro fichero pueda importarlo.

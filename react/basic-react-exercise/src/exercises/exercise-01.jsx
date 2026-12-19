@@ -4,13 +4,13 @@ function WorkshopHeader({ name }) {
 
 export default function Exercise01() {
     const WORKSHOP_NAME = "Bicis Rápidas";
-    const availableBikes = 5 + 2;
+    const AVAILABLE_BIKES = 5 + 2;
 
     return (
         <main>
             <h1>Ejercicio 1</h1>
             <WorkshopHeader name={WORKSHOP_NAME} />
-            <p>Bicicletas preparadas: {availableBikes}</p>
+            <p>Bicicletas preparadas: {AVAILABLE_BIKES}</p>
         </main>
     );
 }
