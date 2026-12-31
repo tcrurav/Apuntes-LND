@@ -1,3 +1,8 @@
+<p align="right">
+  <a href="./LND-UT2-React-TypeScript-Basico.md" title="Español"><img src="../flags/es.svg" width="40" height="24" alt="Español"></a>
+  <a href="./LND-UT2-React-TypeScript-Basico.en.md" title="English"><img src="../flags/gb.svg" width="40" height="24" alt="English"></a>
+</p>
+
 # U.T. 4 — React básico con TypeScript
 
 **Lenguajes de Marcas y Sistemas de Gestión de Información (LND)**
