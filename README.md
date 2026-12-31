@@ -12,7 +12,7 @@ Estos apuntes recopilan los conceptos más importantes del módulo de Lenguajes 
 - [HTML](./html/LND-UT2-HTML-Basico.md)
 - [CSS](./css/LND-UT2-CSS-Basico.md)
 - [Vanilla JavaScript](./JavaScript/LND-UT2-JavaScript-Basico.md)
-- [React](./react/LND-UT2-React-Basico.md)
+- [React con JavaScript](./react/LND-UT2-React-Basico.md)
 - [React con TypeScript](./react-typescript/LND-UT2-React-TypeScript-Basico.md)
 
 ## Recursos para ampliar conocimientos

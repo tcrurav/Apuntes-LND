@@ -12,7 +12,7 @@ These notes cover key concepts from the Markup Languages and Information Managem
 - [HTML](./html/LND-UT2-HTML-Basico.en.md)
 - [CSS](./css/LND-UT2-CSS-Basico.en.md)
 - [Vanilla JavaScript](./JavaScript/LND-UT2-JavaScript-Basico.en.md)
-- [React](./react/LND-UT2-React-Basico.en.md)
+- [React with JavaScript](./react/LND-UT2-React-Basico.en.md)
 - [React with TypeScript](./react-typescript/LND-UT2-React-TypeScript-Basico.en.md)
 
 ## Further reading
