@@ -347,10 +347,10 @@ React provides event types appropriate to the element that produces them:
 | --- | --- |
 | Button `onClick` | `MouseEvent<HTMLButtonElement>` |
 | Input `onChange` | `ChangeEvent<HTMLInputElement>` |
-| Form `onSubmit` | `FormEvent<HTMLFormElement>` |
+| Form `onSubmit` | `SyntheticEvent<HTMLFormElement, SubmitEvent>` |
 | Select `onChange` | `ChangeEvent<HTMLSelectElement>` |
 
-Import these types from React when needed. For handlers written directly in JSX, the editor usually infers the type.
+Import these types from React when needed. For `onSubmit`, React wraps the native `SubmitEvent` in a `SyntheticEvent`. For handlers written directly in JSX, the editor usually infers the type.
 
 ```tsx
 import type { MouseEvent } from "react";
@@ -446,7 +446,7 @@ Create `src/exercises/exercise-03.tsx`:
 
 ```tsx
 import { useState } from "react";
-import type { ChangeEvent, FormEvent } from "react";
+import type { ChangeEvent, SyntheticEvent } from "react";
 
 type Feedback = {
     kind: "success" | "error";
@@ -462,7 +462,7 @@ export default function Exercise03() {
         setFeedback(null);
     }
 
-    function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    function handleSubmit(event: SyntheticEvent<HTMLFormElement, SubmitEvent>) {
         event.preventDefault();
         const cleanBrand = brand.trim();
 
@@ -514,7 +514,7 @@ Change the `App.tsx` import to `./exercises/exercise-03`.
 What to notice:
 
 1. `ChangeEvent<HTMLInputElement>` lets us safely read the field value.
-2. `FormEvent<HTMLFormElement>` represents the form event. `preventDefault()` prevents the browser's usual submission.
+2. `SyntheticEvent<HTMLFormElement, SubmitEvent>` types the React event and its native submit event. `preventDefault()` prevents the browser's usual submission.
 3. `Feedback | null` means that no message exists initially. The `?.` operator avoids reading properties when the value is null.
 4. `noValidate` disables built-in validation so we can practice our own logic.
 5. Messages appear next to the form. ARIA attributes help communicate errors and status changes.
@@ -644,7 +644,7 @@ Create `src/exercises/exercise-04.tsx` with a search field, a form for adding an
 
 ```tsx
 import { useState } from "react";
-import type { FormEvent } from "react";
+import type { SyntheticEvent } from "react";
 import type { Bike, BikeInput } from "../types/bike";
 import { INITIAL_BIKES } from "../data/initial-bikes";
 
@@ -680,7 +680,7 @@ export default function Exercise04() {
         setMessage("");
     }
 
-    function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    function handleSubmit(event: SyntheticEvent<HTMLFormElement, SubmitEvent>) {
         event.preventDefault();
         setMessage("");
         const price = Number(priceText);
@@ -876,7 +876,7 @@ Copy `src/exercises/exercise-04.tsx` to a new file, `src/exercises/exercise-05.t
 
    ```tsx
    import { useEffect, useState } from "react";
-   import type { FormEvent } from "react";
+   import type { SyntheticEvent } from "react";
    import type { Bike, BikeInput } from "../types/bike";
    import { loadBikes, saveBikes } from "../utils/bike-storage";
    ```
@@ -943,7 +943,7 @@ The parent `Exercise06` owns the inventory, selected bike, and search. `BikeForm
 
 ```tsx
 import { useState } from "react";
-import type { FormEvent } from "react";
+import type { SyntheticEvent } from "react";
 import type { Bike, BikeInput } from "../types/bike";
 
 type BikeFormProps = {
@@ -960,7 +960,7 @@ export default function BikeForm({ initialBike, onSave, onCancel }: BikeFormProp
     );
     const [error, setError] = useState("");
 
-    function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    function handleSubmit(event: SyntheticEvent<HTMLFormElement, SubmitEvent>) {
         event.preventDefault();
         const price = Number(priceText);
 

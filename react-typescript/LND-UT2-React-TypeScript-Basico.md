@@ -462,10 +462,10 @@ React proporciona tipos de eventos adecuados al elemento que los produce:
 | --- | --- |
 | `onClick` de un botón | `MouseEvent<HTMLButtonElement>` |
 | `onChange` de un input | `ChangeEvent<HTMLInputElement>` |
-| `onSubmit` de un formulario | `FormEvent<HTMLFormElement>` |
+| `onSubmit` de un formulario | `SyntheticEvent<HTMLFormElement, SubmitEvent>` |
 | `onChange` de un select | `ChangeEvent<HTMLSelectElement>` |
 
-Importaremos estos tipos desde React cuando los necesitemos. Para manejadores definidos directamente en JSX, el editor suele inferir el tipo.
+Importaremos estos tipos desde React cuando los necesitemos. En `onSubmit`, React envuelve el evento nativo `SubmitEvent` en un `SyntheticEvent`. Para manejadores definidos directamente en JSX, el editor suele inferir el tipo.
 
 ```tsx
 import type { MouseEvent } from "react";
@@ -565,7 +565,7 @@ Incluso un input con `type="number"` devuelve su valor textual mediante `current
 
 ```tsx
 import { useState } from "react";
-import type { ChangeEvent, FormEvent } from "react";
+import type { ChangeEvent, SyntheticEvent } from "react";
 
 type Feedback = {
     kind: "success" | "error";
@@ -581,7 +581,7 @@ export default function Exercise03() {
         setFeedback(null);
     }
 
-    function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    function handleSubmit(event: SyntheticEvent<HTMLFormElement, SubmitEvent>) {
         event.preventDefault();
 
         const cleanBrand = brand.trim();
@@ -638,7 +638,7 @@ import Exercise from "./exercises/exercise-03";
 ### 3.3. Analiza el código
 
 1. `ChangeEvent<HTMLInputElement>` permite consultar el valor del campo con seguridad.
-2. `FormEvent<HTMLFormElement>` representa el evento del formulario. `preventDefault()` evita su envío convencional.
+2. `SyntheticEvent<HTMLFormElement, SubmitEvent>` tipa el evento de React y su evento nativo de envío. `preventDefault()` evita el envío convencional.
 3. `Feedback | null` expresa que inicialmente no existe un mensaje. El operador `?.` evita acceder a propiedades cuando el valor es nulo.
 4. `noValidate` desactiva la validación automática para practicar nuestra propia lógica.
 5. Los mensajes se presentan junto al formulario. Los atributos ARIA ayudan a comunicar el error y los cambios de estado.
@@ -774,7 +774,7 @@ Crearemos una interfaz con buscador, formulario de alta y edición, y botones de
 
 ```tsx
 import { useState } from "react";
-import type { FormEvent } from "react";
+import type { SyntheticEvent } from "react";
 import type { Bike, BikeInput } from "../types/bike";
 import { INITIAL_BIKES } from "../data/initial-bikes";
 
@@ -801,7 +801,7 @@ export default function Exercise04() {
         setError("");
     }
 
-    function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    function handleSubmit(event: SyntheticEvent<HTMLFormElement, SubmitEvent>) {
         event.preventDefault();
         setMessage("");
 
@@ -1054,7 +1054,7 @@ Realiza estos cuatro cambios. El resto del código queda igual al ejercicio 4.
 
 ```tsx
 import { useEffect, useState } from "react";
-import type { FormEvent } from "react";
+import type { SyntheticEvent } from "react";
 import type { Bike, BikeInput } from "../types/bike";
 import { loadBikes, saveBikes } from "../utils/bike-storage";
 ```
@@ -1157,7 +1157,7 @@ El padre mantiene el inventario y define las operaciones CRUD. La lista informa 
 
 ```tsx
 import { useState } from "react";
-import type { FormEvent } from "react";
+import type { SyntheticEvent } from "react";
 import type { Bike, BikeInput } from "../types/bike";
 
 type BikeFormProps = {
@@ -1174,7 +1174,7 @@ export default function BikeForm({ initialBike, onSave, onCancel }: BikeFormProp
     );
     const [error, setError] = useState("");
 
-    function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    function handleSubmit(event: SyntheticEvent<HTMLFormElement, SubmitEvent>) {
         event.preventDefault();
         const price = Number(priceText);
 
