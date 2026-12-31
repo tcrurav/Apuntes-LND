@@ -3,7 +3,7 @@
   <a href="./LND-UT2-React-Basico.en.md" title="English"><img src="../flags/gb.svg" width="40" height="24" alt="English"></a>
 </p>
 
-# Unit 4 — React Basics
+# Unit 4 — React Basics with JavaScript
 
 *A hands-on guide to learning by doing*
 
@@ -174,7 +174,7 @@ Copy the following code in `index.html` (root):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>React básico — Taller de bicicletas</title>
+    <title>React Basics with JavaScript — Bicycle Workshop</title>
 </head>
 <body>
     <div id="root"></div>
@@ -1497,7 +1497,7 @@ Take into account the following aspects:
 
 ### 7.1. Equivalence between JavaScript and React
 
-| Basic JavaScript | Basic React |
+| Basic JavaScript | React with JavaScript |
 | --- | --- |
 | Static HTML | JSX returned by components |
 | `document.getElementById()` to update text | State and expressions in JSX |

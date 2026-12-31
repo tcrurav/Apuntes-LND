@@ -3,7 +3,7 @@
   <a href="./LND-UT2-React-Basico.en.md" title="English"><img src="../flags/gb.svg" width="40" height="24" alt="English"></a>
 </p>
 
-# U.T. 4 — React básico
+# U.T. 4 — React básico con JavaScript
 
 *Una guía muy práctica: aprende haciendo*
 
@@ -174,7 +174,7 @@ Copia el siguiente código en `index.html` (en la raíz):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>React básico — Taller de bicicletas</title>
+    <title>React básico con JavaScript — Taller de bicicletas</title>
 </head>
 <body>
     <div id="root"></div>
@@ -1497,7 +1497,7 @@ Resultado del proyecto modular después de añadir y editar una bicicleta y elim
 
 ### 7.1. Equivalencias entre JavaScript y React
 
-| JavaScript básico | React básico |
+| JavaScript básico | React básico con JavaScript |
 | --- | --- |
 | HTML estático | JSX devuelto por componentes |
 | `document.getElementById()` para actualizar texto | Estado y expresiones en JSX |

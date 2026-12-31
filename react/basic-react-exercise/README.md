@@ -3,7 +3,7 @@
   <a href="./README.en.md" title="English"><img src="../../flags/gb.svg" width="40" height="24" alt="English"></a>
 </p>
 
-# React básico — ejemplos de LND
+# React básico con JavaScript — ejemplos de LND
 
 1. Instala una versión LTS de Node.js (22.12 o posterior, o la exigida por Vite).
 2. Abre esta carpeta en Visual Studio Code y ejecuta:

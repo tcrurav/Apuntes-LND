@@ -3,7 +3,7 @@
   <a href="./README.en.md" title="English"><img src="../../flags/gb.svg" width="40" height="24" alt="English"></a>
 </p>
 
-# React Basics — LND Examples
+# React Basics with JavaScript — LND Examples
 
 1. Install an LTS release of Node.js (22.12 or later, or the version required by Vite).
 2. Open this folder in Visual Studio Code and run:

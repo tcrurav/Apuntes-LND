@@ -1504,7 +1504,7 @@ Se ejecuta después del montaje inicial y tras los renderizados en los que cambi
 
 ## 8. Referencias
 
-- Apuntes de partida: [Apuntes-LND — React básico](https://github.com/tcrurav/Apuntes-LND/blob/main/react/LND-UT2-React-Basico.md). Estructura didáctica de referencia; los ejemplos de esta unidad están redactados para TypeScript.
+- Apuntes de partida: [Apuntes-LND — React básico con JavaScript](https://github.com/tcrurav/Apuntes-LND/blob/main/react/LND-UT2-React-Basico.md). Estructura didáctica de referencia; los ejemplos de esta unidad están redactados para TypeScript.
 - [React — Aprender React](https://react.dev/learn)
 - [React — Usar TypeScript](https://react.dev/learn/typescript)
 - [React — useState](https://react.dev/reference/react/useState)

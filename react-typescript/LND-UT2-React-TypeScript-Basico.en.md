@@ -1260,7 +1260,7 @@ After the initial mount and after renders where the `bikes` reference changes. S
 
 ## 8. References
 
-- Starting notes: [Apuntes-LND — React basics](https://github.com/tcrurav/Apuntes-LND/blob/main/react/LND-UT2-React-Basico.md). This unit follows its teaching structure; the examples here are adapted for TypeScript.
+- Starting notes: [Apuntes-LND — React basics with JavaScript](https://github.com/tcrurav/Apuntes-LND/blob/main/react/LND-UT2-React-Basico.md). This unit follows its teaching structure; the examples here are adapted for TypeScript.
 - [React — Learn React](https://react.dev/learn)
 - [React — Using TypeScript](https://react.dev/learn/typescript)
 - [React — useState](https://react.dev/reference/react/useState)
