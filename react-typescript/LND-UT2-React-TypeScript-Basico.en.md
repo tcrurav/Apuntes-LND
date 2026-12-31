@@ -46,7 +46,7 @@ let brand: string = "Orbea";
 let price: number = 850;
 let available: boolean = true;
 
-// Uncomment this line to see a TypeScript error:
+// Later on we will see that uncommenting the following line will make TypeScript warn us that the value does not match the declared type:
 // price = "eight hundred";
 ```
 

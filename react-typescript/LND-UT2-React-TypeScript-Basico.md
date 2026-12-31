@@ -41,7 +41,7 @@ let brand: string = "Orbea";
 let price: number = 850;
 let available: boolean = true;
 
-// Descomenta esta línea para observar el error de TypeScript:
+// Más adelante veremos que al descomentar la línea siguiente TypeScript nos avisará de que el valor no coincide con el tipo declarado:
 // price = "ochocientos";
 ```
 
